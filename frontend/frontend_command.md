@@ -1,0 +1,1 @@
+cd /home/hamza/Videos/new\ prompt/frontend && "/home/hamza/Videos/new prompt/.venv/bin/python" -m streamlit run streamlit_app.py --server.port 8501

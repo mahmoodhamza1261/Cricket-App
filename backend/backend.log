@@ -1,0 +1,71 @@
+nohup: ignoring input
+INFO:     Started server process [11245]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:33146 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44796 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36294 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57888 - "GET /chat/sample-questions/test-id HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:46596 - "POST /chat/store-matchup/test-id HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32998 - "GET /chat/sample-questions/test-id HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44434 - "GET /players/pakistan-squad/T20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39790 - "GET /players/pakistan-squad/T20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39798 - "GET /players/teams HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35928 - "GET /players/teams HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35942 - "GET /players/team-squad/India/T20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35956 - "GET /matchup/validate/bowler/batsman HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35960 - "GET /matchup/validate/bowler/batsman HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35974 - "GET /matchup/validate/bowler/wicket_keeper HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35990 - "GET /matchup/validate/bowler/all_rounder HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35992 - "GET /matchup/validate/bowler/wicket_keeper HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35998 - "GET /matchup/validate/bowler/all_rounder HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36002 - "GET /matchup/validate/bowler/batsman HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36004 - "GET /matchup/validate/bowler/wicket_keeper HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36020 - "GET /matchup/validate/bowler/batsman HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36030 - "GET /matchup/validate/bowler/batsman HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36046 - "GET /players/team-squad/India/T20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36050 - "GET /matchup/validate/bowler/batsman HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36060 - "GET /matchup/validate/bowler/batsman HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36074 - "GET /matchup/validate/bowler/wicket_keeper HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36088 - "GET /matchup/validate/bowler/all_rounder HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36098 - "GET /matchup/validate/bowler/wicket_keeper HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36108 - "GET /matchup/validate/bowler/all_rounder HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36114 - "GET /matchup/validate/bowler/batsman HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36118 - "GET /matchup/validate/bowler/wicket_keeper HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36126 - "GET /matchup/validate/bowler/batsman HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36138 - "GET /matchup/validate/bowler/batsman HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36148 - "POST /matchup/create HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36154 - "POST /chat/store-matchup/1327eb89-e12e-42f5-ba52-ac6af5637606 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36162 - "GET /chat/sample-questions/1327eb89-e12e-42f5-ba52-ac6af5637606 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48902 - "GET /chat/sample-questions/1327eb89-e12e-42f5-ba52-ac6af5637606 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48910 - "GET /chat/sample-questions/1327eb89-e12e-42f5-ba52-ac6af5637606 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48918 - "POST /chat/advice HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43216 - "GET /chat/sample-questions/1327eb89-e12e-42f5-ba52-ac6af5637606 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35980 - "GET /chat/sample-questions/1327eb89-e12e-42f5-ba52-ac6af5637606 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35996 - "GET /chat/sample-questions/1327eb89-e12e-42f5-ba52-ac6af5637606 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36008 - "POST /chat/advice HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45950 - "GET /chat/sample-questions/1327eb89-e12e-42f5-ba52-ac6af5637606 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58038 - "GET /chat/sample-questions/1327eb89-e12e-42f5-ba52-ac6af5637606 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58712 - "GET /chat/sample-questions/1327eb89-e12e-42f5-ba52-ac6af5637606 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58716 - "POST /chat/advice HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42202 - "GET /chat/sample-questions/1327eb89-e12e-42f5-ba52-ac6af5637606 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54858 - "GET /chat/sample-questions/1327eb89-e12e-42f5-ba52-ac6af5637606 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33422 - "GET /chat/sample-questions/1327eb89-e12e-42f5-ba52-ac6af5637606 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33438 - "POST /chat/advice HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49232 - "GET /chat/sample-questions/1327eb89-e12e-42f5-ba52-ac6af5637606 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47142 - "GET /chat/sample-questions/1327eb89-e12e-42f5-ba52-ac6af5637606 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47156 - "GET /chat/sample-questions/1327eb89-e12e-42f5-ba52-ac6af5637606 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47166 - "POST /chat/advice HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40474 - "GET /chat/sample-questions/1327eb89-e12e-42f5-ba52-ac6af5637606 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56132 - "GET /players/pakistan-squad/T20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38344 - "GET /players/pakistan-squad/T20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38352 - "GET /players/pakistan-squad/T20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38360 - "POST /players/search HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35724 - "GET /players/pakistan-squad/T20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35732 - "GET /players/pakistan-squad/T20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35746 - "POST /players/search HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [11245]

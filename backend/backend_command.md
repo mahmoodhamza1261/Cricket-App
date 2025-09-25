@@ -1,0 +1,1 @@
+cd /home/hamza/Videos/new\ prompt/backend && "/home/hamza/Videos/new prompt/.venv/bin/python" -m uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
